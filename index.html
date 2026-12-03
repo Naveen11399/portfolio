@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naveen Kumar K — QA Automation Engineer | Selenium • Playwright • AI-Assisted Testing</title>
+<meta name="description" content="QA Automation Engineer portfolio: Java Selenium, Playwright + TypeScript, Claude Code, MCP, Jenkins, AI-assisted test engineering for manufacturing (MES) software.">
+<style>
+:root{--bg:#0a0a1f;--panel:#12122e;--card:#15163a;--line:#2a2b5e;--tx:#eef0ff;--mut:#a8abd6;--c1:#6366f1;--c2:#a855f7;--c3:#ec4899;--cy:#22d3ee;--acc:#22d3ee;--acc2:#a5b4fc;--warn:#fbbf24;--grad:linear-gradient(120deg,#22d3ee,#6366f1 45%,#ec4899)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,"Segoe UI",Calibri,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;
+background-image:radial-gradient(900px 500px at 85% -5%,rgba(168,85,247,.28),transparent 60%),radial-gradient(800px 500px at -5% 10%,rgba(34,211,238,.18),transparent 60%),radial-gradient(700px 500px at 50% 100%,rgba(236,72,153,.12),transparent 60%);background-attachment:fixed}
+a{color:var(--cy);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:rgba(10,10,31,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:11px;align-items:center;flex-wrap:wrap;padding:12px 22px}
+nav b{margin-right:auto;font-size:17px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a{color:var(--mut);font-size:13px;white-space:nowrap}section,header{scroll-margin-top:72px}nav a:hover{color:#fff;text-decoration:none}
+nav a.cta{background:var(--grad);color:#fff;padding:7px 14px;border-radius:99px;font-weight:600}
+header.hero{padding:76px 0 46px}
+.hero .row{display:flex;gap:42px;align-items:center;flex-wrap:wrap}
+.avatar{width:170px;height:170px;border-radius:50%;display:grid;place-items:center;font-size:56px;font-weight:800;color:#fff;background:var(--grad);box-shadow:0 0 0 6px rgba(99,102,241,.25),0 0 70px rgba(168,85,247,.55)}
+.tag{display:inline-block;border:1px solid var(--line);color:var(--acc2);padding:4px 12px;border-radius:99px;font-size:13px;margin:0 6px 8px 0;background:rgba(21,22,58,.8)}
+h1{font-size:44px;line-height:1.12;margin:10px 0}
+h1 span,.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17.5px;color:var(--mut);max-width:800px}
+.btn{display:inline-block;padding:11px 20px;border-radius:99px;border:1px solid var(--c1);color:#fff;margin:16px 10px 0 0;font-weight:600;transition:.2s}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 28px rgba(99,102,241,.45)}
+.btn.fill{background:var(--grad);border-color:transparent}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.chip{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:14px;color:var(--mut)}.chip b{color:#fff;display:block;font-size:17px}
+section{padding:54px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;margin:0 0 8px;display:inline-block}
+h2::after{content:"";display:block;height:4px;width:60%;margin-top:7px;border-radius:4px;background:var(--grad)}
+h2 small{display:block;font-size:14px;color:var(--mut);font-weight:400;margin-top:10px}
+h3{font-size:18px;margin:0 0 6px;color:var(--acc2)}
+.grid{display:grid;gap:18px;margin-top:24px}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:linear-gradient(160deg,rgba(26,27,70,.95),rgba(18,18,46,.95));border:1px solid var(--line);border-radius:16px;padding:20px;transition:.25s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--grad);opacity:.85}
+.card:hover{transform:translateY(-4px);border-color:var(--c1);box-shadow:0 12px 36px rgba(99,102,241,.25)}
+.card p{margin:6px 0;color:var(--mut);font-size:15px}.card ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:15px}.card li{margin:4px 0}
+.num{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--grad);color:#fff;font-weight:700;margin-right:9px}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-top:22px}
+.step{flex:1 1 135px;background:rgba(21,22,58,.9);border:1px solid var(--line);border-radius:14px;padding:13px;font-size:14px;position:relative;color:var(--mut)}
+.step b{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:3px;font-size:15px}
+.step::after{content:"\2192";position:absolute;right:-13px;top:40%;color:var(--c3);z-index:2}.step:last-child::after{content:""}
+pre{background:#080818;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font-size:13px;color:#c7d2fe;line-height:1.5}
+code{color:var(--c3)}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px;background:rgba(18,18,46,.7);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:#fff;font-weight:600;background:linear-gradient(90deg,rgba(99,102,241,.45),rgba(168,85,247,.35))}td:first-child{color:var(--tx);font-weight:600;white-space:nowrap}td{color:var(--mut)}
+.note{border-left:4px solid var(--c3);background:rgba(236,72,153,.08);padding:12px 16px;border-radius:0 12px 12px 0;color:var(--mut);margin-top:18px;font-size:14.5px}
+.tl{border-left:2px solid var(--line);margin-top:22px;padding-left:22px}.tl .it{margin-bottom:24px;position:relative}
+.tl .it::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px rgba(99,102,241,.25)}
+.tl .when{color:var(--cy);font-size:13px;font-weight:600}
+.contact-box{background:linear-gradient(135deg,rgba(99,102,241,.3),rgba(236,72,153,.22));border:1px solid var(--line);border-radius:20px;padding:30px}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.ico{width:18px;height:18px;vertical-align:-3px;margin-left:8px}nav a.cta .ico{width:15px;height:15px;margin-left:6px}
+@media(max-width:760px){nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:14px;scrollbar-width:none}nav .wrap::-webkit-scrollbar{display:none}nav b{display:none}nav a{flex:0 0 auto}
+header.hero{padding:44px 0 30px}.hero .row{gap:22px}.btn{padding:10px 16px;margin:12px 8px 0 0;font-size:14px}h2{font-size:25px}section{padding:38px 0}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}td:first-child{white-space:normal}.contact-box{padding:20px}.lead{font-size:16px}}
+@media(max-width:640px){h1{font-size:30px}.step::after{content:""}.avatar{width:120px;height:120px;font-size:40px}}
+@media print{nav{display:none}body{background:#fff;color:#000;background-image:none}.card,.step{border-color:#bbb;background:#fff}h1 span,h2,h3,.step b,.grad{color:#1F3864;-webkit-text-fill-color:#1F3864}.card p,.card ul,td,.lead{color:#222}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Naveen Kumar K</b>
+<a href="#about">About</a><a href="#ownership">Ownership</a><a href="#ai">AI-System</a><a href="#flow">App flow</a><a href="#selenium">Selenium</a><a href="#playwright">Playwright</a><a href="#workflow">Workflow</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="cta" href="Naveen_Kumar_K_Resume.pdf" download>Resume<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg></a></div></nav>
+
+<header class="hero"><div class="wrap" id="about"><div class="row">
+  <div class="avatar">NK</div>
+  <div style="flex:1;min-width:300px">
+  <span class="tag">QA Automation Engineer (SDET)</span><span class="tag">Java Selenium</span><span class="tag">Playwright + TypeScript</span><span class="tag">Claude Code</span><span class="tag">MCP</span><span class="tag">Jenkins</span>
+  <h1>Hi, I am Naveen. I build test automation that <span>AI helps write</span> and humans approve.</h1>
+  <p class="lead">3.8+ years automating manufacturing (MES), SaaS, eCommerce, CMS and logistics software. At Chemiasoft I designed and built the Selenium and Java automation framework from scratch. I automate the Platinum, PAM, Warehouse, Packaging and Manufacturing products in Java Selenium, built a Playwright + TypeScript framework for Manufacturing, and run an AI-assisted workflow where Claude Code explores the live application through Playwright MCP, drafts test cases, and automates only after my approval.</p>
+  <a class="btn fill" href="Naveen_Kumar_K_Resume.pdf" download>Download Resume (PDF)<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg></a><a class="btn" href="#ai">See the AI-System</a><a class="btn" href="https://www.linkedin.com/in/naveen-kumar-55ba571b8/" target="_blank" rel="noopener">LinkedIn<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a class="btn" href="https://github.com/Naveen11399" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+  <div class="chips"><div class="chip"><b>3.8+ years</b>test automation</div><div class="chip"><b>Selenium + Playwright</b>Java and TypeScript</div><div class="chip"><b>AI-assisted</b>Claude Code and MCP</div><div class="chip"><b>Built from scratch</b>Selenium framework at Chemiasoft</div></div>
+  </div></div></div></header>
+
+<section id="highlights"><div class="wrap">
+  <h2>What I do <small>Day to day at Chemiasoft</small></h2>
+  <div class="grid g3">
+    <div class="card"><h3>Automate</h3><p>End-to-end functional, regression and smoke scripts for five MES products in Selenium + Java; one product in Playwright + TypeScript.</p></div>
+    <div class="card"><h3>Explore and approve</h3><p>Claude explores the live app with Playwright MCP and drafts test cases. I review and approve them, then automate.</p></div>
+    <div class="card"><h3>Run on Jenkins</h3><p>Scripts run whenever developers ship a change or enhancement, locally and on the Jenkins server.</p></div>
+    <div class="card"><h3>Debug and report</h3><p>Read the report first, classify the cause (application, script, data, environment), fix script issues, and report application issues to developers.</p></div>
+    <div class="card"><h3>Hand over to manual QA</h3><p>After the automated pass and developer fixes, the build is released to manual QA.</p></div>
+    <div class="card"><h3>Team and platform</h3><p>GitLab merges and conflict resolution, WAR deployment, and environment and database checks before runs.</p></div>
+  </div>
+</div></section>
+
+<section id="ownership"><div class="wrap">
+  <h2>Framework development <small>Built from scratch at Chemiasoft</small></h2>
+  <div class="grid g2">
+    <div class="card"><h3>Selenium + Java framework</h3><p>Designed and developed the complete automation framework: locators, actions, test scripts, utilities, JSON test data, reporting and Jenkins integration.</p></div>
+    <div class="card"><h3>Reusable foundation</h3><p>Wait and synchronization methods, retry, dynamic locators, grid validation, screenshots, logging and reporting, shared by all five products.</p></div>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <h2>The AI-System <small>A knowledge, rules and memory layer built on top of the Selenium framework so AI-assisted automation stays consistent across many sessions</small></h2>
+  <p class="lead">It does not replace the framework. It gives Claude Code the application knowledge, the rules and the memory it needs, so every session starts from the same facts and the same approval gates.</p>
+  <div class="grid g2">
+    <div class="card"><h3><span class="num">1</span>Knowledge</h3><p>What the application is and how it works.</p><ul><li>Application flow end to end, modules and business rules</li><li>Framework guide: every utility, naming rule and convention</li><li>Product specification condensed per requirement</li><li>Index of all test scenarios with automation status; known issues</li></ul></div>
+    <div class="card"><h3><span class="num">2</span>AI Rules</h3><p>The operating contract Claude must follow, checked before every action.</p><ul><li>Master, coding, locator, testing, review and security rules</li><li>Write boundaries: Claude may edit scripts, actions and locators, but must ask before touching anything else</li><li>Stop and ask when application behaviour is unclear</li><li>Rules never change without my explicit permission</li></ul></div>
+    <div class="card"><h3><span class="num">3</span>Exploration</h3><p>Live findings gathered with Playwright MCP.</p><ul><li>Screens, lists, tabs and flows opened and recorded</li><li>Negative and missing scenarios noted for every exploration</li><li>Out-of-scope modules explicitly listed</li></ul></div>
+    <div class="card"><h3><span class="num">4</span>Automation</h3><p>Pointers and notes for the real code.</p><ul><li>File-level code map per module, populated vs empty classes</li><li>Daily automation plan: what is done, what is next</li><li>Readiness notes and open questions per module</li></ul></div>
+    <div class="card"><h3><span class="num">5</span>Test Data</h3><p>Where data lives, without copying secrets.</p><ul><li>JSON data keyed by test ID; runtime values written during the run</li><li>Excel test plan as the authored source</li><li>Environment settings described by key, never by value</li><li>A log of every database change</li></ul></div>
+    <div class="card"><h3><span class="num">6</span>Execution</h3><p>How runs and reports are laid out.</p><ul><li>Reports, screenshots at the end of every step, logs</li><li>Jenkins and local runs documented separately</li></ul></div>
+    <div class="card"><h3><span class="num">7</span>AI Analysis</h3><p>Every run is written up, pass or fail.</p><ul><li>Execution summary, root cause and proposed fix before any code is touched</li><li>Fix applied only after my confirmation</li><li>MCP session log for every live exploration</li></ul></div>
+    <div class="card"><h3><span class="num">8</span>Memory</h3><p>Lessons that survive between sessions, kept in Git.</p><ul><li>Typed memories: user, feedback, project, reference</li><li>Previous failures and confirmed solutions</li><li>Reusable patterns so a mistake is made once</li></ul></div>
+    <div class="card"><h3><span class="num">9</span>CI/CD</h3><p>How changes reach the pipeline.</p><ul><li>Git workflow and push discipline; push only on request</li><li>Jenkins nightly and change-triggered runs</li></ul></div>
+    <div class="card"><h3><span class="num">10</span>Metrics</h3><p>Honest numbers from real runs.</p><ul><li>Per-test coverage pages: steps, reviewed status, automated, passed, failed, known defects</li><li>Issue tracker of confirmed application issues</li><li>Failure and run-time analysis</li></ul></div>
+  </div>
+  <div class="note"><b>Governance:</b> every risky step needs approval: framework code, rule changes, database writes, shared-drive writes and new test cases. Claude drafts, I decide.</div>
+</div></section>
+
+<section id="flow"><div class="wrap">
+  <h2>Application flow I automate <small>A manufacturing execution system (MES) that takes a product from master data to a completed batch record</small></h2>
+  <div class="flow">
+    <div class="step"><b>Reference data</b>Products, markets, parameters, equipment</div>
+    <div class="step"><b>Master record</b>Recipe: BOM, procedure groups, steps, checks</div>
+    <div class="step"><b>Work order</b>Planned production against a master record</div>
+    <div class="step"><b>Warehouse</b>Dispensing notes, material issue, labels</div>
+    <div class="step"><b>Batch records</b>Groups and steps executed by operators</div>
+    <div class="step"><b>Checks</b>In-process checks, line clearance, yield</div>
+    <div class="step"><b>Close</b>Review, approval, completion</div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h3>What makes it hard to automate</h3><ul><li>PrimeFaces/JSF pages with AJAX partial updates and changing element ids</li><li>Multi-role workflows with approvals at several steps</li><li>Values created in one test (batch numbers, IDs) used by later tests</li><li>One active session per user, so tests must log out cleanly</li></ul></div>
+    <div class="card"><h3>How the framework answers it</h3><ul><li>Locators by label and structure, never by id</li><li>Wait strategy that holds until loaders and AJAX are idle</li><li>Runtime values written to JSON and read by later steps</li><li>Short-lived toast messages verified with dedicated timing handling</li></ul></div>
+  </div>
+</div></section>
+
+<section id="selenium"><div class="wrap">
+  <h2>Project 1: Selenium + Java <small>Platinum, PAM, Warehouse, Packaging and Manufacturing</small></h2>
+  <div class="grid g2">
+    <div class="card"><h3>Architecture</h3>
+<pre>locators/   element definitions only
+actions/    business actions + verifications
+scripts/    test scenarios (no locators)
+utilities/  waits, verify, browser, toast, DB
+JSON data   test data keyed by test ID</pre></div>
+    <div class="card"><h3>What it covers</h3><ul><li>Functional, regression and smoke scenarios</li><li>Multi-role workflows and approvals</li><li>Database checks, resets for re-runs, PDF label checks</li><li>Extent Reports with a screenshot at the end of every step</li><li>TestNG groups and a suite file per scenario</li></ul></div>
+    <div class="card"><h3>Execution</h3><ul><li>Jenkins runs after developer changes and enhancements</li><li>Failures classified: application, script, data, environment</li><li>Failures documented before any fix</li></ul></div>
+    <div class="card"><h3>Stack</h3><p>Java, Selenium WebDriver, TestNG, Maven, Page Object Model, JSON, MySQL, Jenkins, GitLab, Extent Reports, Log4j2.</p></div>
+  </div>
+</div></section>
+
+<section id="playwright"><div class="wrap">
+  <h2>Project 2: Playwright + TypeScript <small>Manufacturing product — built from scratch</small></h2>
+  <div class="grid g2">
+    <div class="card"><h3>Folder design</h3>
+<pre>src/locators/   element definitions only
+src/actions/    verifications + actions
+src/core/       BaseActions, PrimeFaces helpers
+src/fixtures/   gives actions to tests; auto logout
+src/data/       zod-validated JSON loader
+src/utils/      verify, report, grid, toast, ui
+tests/          specs: fixtures + actions only
+test-cases/     reviewed test cases per test ID</pre></div>
+    <div class="card"><h3>Design decisions</h3><ul><li>Locator priority: role, label, text, then structure; no ids</li><li>No <code>waitForTimeout</code>, no <code>force</code> clicks, no <code>networkidle</code></li><li>Soft verifications logged as expected vs actual, with a screenshot on failure</li><li>Per-environment config and users; secrets kept out of the repo</li><li>Known application defects marked at the exact failing step</li></ul></div>
+    <div class="card"><h3>Reporting and CI</h3><ul><li>Allure report with run totals</li><li>Video and screenshot on every test; trace on retry</li><li>Coverage report per test ID and an Excel export of reviewed test cases</li><li>Docker image and a GitHub Actions workflow (nightly and manual runs)</li></ul></div>
+    <div class="card"><h3>AI built into the repo</h3><ul><li>Playwright MCP configured for Claude Code and VS Code</li><li>A rule file Claude reads automatically</li><li>Slash commands: plan, generate, heal, review</li><li>Prompt library that can rebuild the framework step by step</li><li>Learning guides, including a Selenium-to-Playwright mapping</li></ul></div>
+  </div>
+  <table>
+    <tr><th>Selenium + Java</th><th>Playwright + TypeScript</th></tr>
+    <tr><td>Locator classes + action classes</td><td>Locator + action classes composed through fixtures</td></tr>
+    <tr><td>Explicit waits helpers</td><td>Auto-waiting plus one PrimeFaces wait helper</td></tr>
+    <tr><td>Extent Reports</td><td>Allure with step-level evidence</td></tr>
+    <tr><td>Maven + TestNG</td><td>npm + Playwright Test, tags for smoke and regression</td></tr>
+    <tr><td>Jenkins</td><td>GitHub Actions workflow, runner-based</td></tr>
+  </table>
+  <div class="note">Status: the framework is complete and the reference scenario is automated and passing; further scenarios follow the same pattern.</div>
+</div></section>
+
+<section id="workflow"><div class="wrap">
+  <h2>AI-assisted workflow <small>Claude Code and Playwright MCP, with me as the approval gate</small></h2>
+  <div class="flow">
+    <div class="step"><b>1 Explore</b>Claude walks the live app through Playwright MCP</div>
+    <div class="step"><b>2 Draft</b>Test cases written from real behaviour, including negatives</div>
+    <div class="step"><b>3 Approve</b>I review, correct and approve</div>
+    <div class="step"><b>4 Automate</b>Scripts written under the rules; I review every change</div>
+    <div class="step"><b>5 Run</b>Local and Jenkins</div>
+    <div class="step"><b>6 Analyse</b>Cause found before any fix</div>
+    <div class="step"><b>7 Remember</b>Lesson saved to memory</div>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h3>Why it works</h3><p>Rules and memory keep generated code inside the framework, so quality does not depend on the session.</p></div>
+    <div class="card"><h3>What stays human</h3><p>Approving test cases, judging whether something is an application issue, and deciding what gets pushed.</p></div>
+    <div class="card"><h3>Tooling</h3><p>Claude Code, Playwright MCP, custom slash commands, hooks and Git-versioned memory.</p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <table>
+    <tr><th>Area</th><th>Tools</th></tr>
+    <tr><td>Automation (Selenium)</td><td>Java, Selenium WebDriver, TestNG, Maven, POM, Cucumber (BDD), JSON-driven data</td></tr>
+    <tr><td>Automation (Playwright)</td><td>Playwright Test, TypeScript, fixtures, Allure, Playwright MCP</td></tr>
+    <tr><td>AI-assisted testing</td><td>Claude Code, MCP, rule-governed code generation, approval gates, persistent memory, slash commands</td></tr>
+    <tr><td>CI/CD and servers</td><td>Jenkins, GitLab, GitHub Actions, Docker, Zalenium, Linux/RHEL, Tomcat, Nginx, WAR deployment</td></tr>
+    <tr><td>API and performance</td><td>Postman, REST Assured, JMeter (basic)</td></tr>
+    <tr><td>Data and tools</td><td>MySQL, Git, Jira, Redmine, Extent Reports, IntelliJ/Eclipse, VS Code</td></tr>
+  </table>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="it"><div class="when">Apr 2025 – Present</div><h3>QA Automation Engineer, Grade 2 — Chemiasoft Pvt. Ltd., Bangalore</h3><p>Designed and built the Selenium + Java framework from scratch and automated Platinum, PAM, Warehouse, Packaging and Manufacturing; built a Playwright + TypeScript framework for Manufacturing; AI-assisted testing; Jenkins runs, defect reporting, GitLab and WAR deployment.</p></div>
+    <div class="it"><div class="when">Sep 2024 – Mar 2025</div><h3>QA Automation Engineer — Chenosa Technology Solutions, Chennai</h3><p>Selenium + Java automation with POM and JSON data; Zalenium on Docker for parallel runs; cross-browser testing; Extent Reports.</p></div>
+    <div class="it"><div class="when">Feb 2023 – Aug 2024</div><h3>QA Automation Engineer — Piccosoft Software Labs, Chennai</h3><p>Selenium and TestNG web automation, API testing with Postman and REST Assured, Cucumber BDD, Jira.</p></div>
+  </div>
+  <p style="color:var(--mut)">Education: B.E. Mechanical Engineering, University College of Engineering, Panruti (2016–2020). Certification: Automation and Manual Testing, QSpiders.</p>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact-box">
+  <h2>Let us talk</h2>
+  <p class="lead">Open to QA Automation Engineer and SDET roles. Based in Bangalore, India.</p>
+  <p class="lead"><a href="mailto:naveen11399@gmail.com">naveen11399@gmail.com</a> &middot; +91-7538880402</p>
+  <a class="btn fill" href="mailto:naveen11399@gmail.com">Email me<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v14H3zM3 7l9 7 9-7"/></svg></a><a class="btn" href="https://www.linkedin.com/in/naveen-kumar-55ba571b8/" target="_blank" rel="noopener">LinkedIn<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a class="btn" href="https://github.com/Naveen11399" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="btn" href="Naveen_Kumar_K_Resume.pdf" download>Download Resume (PDF)<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg></a>
+</div></div></section>
+<footer><div class="wrap">Naveen Kumar K — QA Automation Engineer. Product details are described generically; no internal addresses, credentials or customer data appear on this page.</div></footer>
+</body>
+</html>
